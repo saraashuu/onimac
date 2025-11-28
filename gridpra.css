@@ -1,0 +1,16 @@
+.parent{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.red{
+    background-color: red;
+    grid-column: 1 / span 4;
+}
+.blue{
+    background-color: blue;
+    grid-column: 2 / span 4;
+}

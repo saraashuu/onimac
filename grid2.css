@@ -1,0 +1,46 @@
+.parent{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr; 
+    grid-template-rows:  1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr ;   
+}
+
+.grey{
+    background-color: grey;
+    grid-column: 1;
+}
+.red{
+     background-color: red;
+     grid-column: 2 / span 3;
+}
+.blue{
+    background-color: blue;
+       grid-column:  1 / span 4;
+       grid-row: 2 / span 6;
+}
+.black2{
+
+  background-color: grey;
+    grid-column: 1 / span 2;
+    grid-template-rows: 8 / span 2;
+}
+.white{
+    background-color: white;
+     grid-column: 3;
+       grid-template-rows: 3 / span 2;
+}
+.cyan{
+    background-color: cyan;
+    grid-column: 4;
+    grid-row: 8;
+
+}
+.green{
+      background-color: green;
+    grid-column: 4;
+      grid-row: 9;
+}
+.MENU{
+  
+}

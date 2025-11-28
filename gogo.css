@@ -1,0 +1,37 @@
+.parent {
+    width: 1200px;
+    height: 2400px; 
+    display: flex;
+    border: 5px solid green;
+   
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.navbar {
+    width: 70%;
+    height: 70px;
+    border: 2px solid red;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.middle {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap : 4px;
+
+}
+
+.last {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap : 4px;
+}
+.logo{
+   align-items: flex-start;
+   flex-direction: row-reverse;
+}
